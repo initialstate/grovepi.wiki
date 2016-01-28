@@ -6,7 +6,7 @@ Go to [https://www.initialstate.com/app#/register/](https://www.initialstate.com
 ###Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Raspberry Pi:
 
-At a command prompt (don’t forget to SSH into your Pi first), run the following command:
+At a command prompt (either via SSH'ing into your Pi or directly on your Pi), run the following command:
 
 ```
 $ cd /home/pi/
