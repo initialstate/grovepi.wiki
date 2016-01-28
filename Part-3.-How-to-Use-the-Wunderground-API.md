@@ -126,6 +126,6 @@ Let's look at what is returned:
 }
 ```
 
-Look at all of that glorious weather data. We just need to make a script to parse it, then ship it to a web-based dashboard. First, let's setup the destination for our data -> Initial State.
+Look at all of that glorious weather data. We just need to make a script to parse it, then ship it to a web-based dashboard. Next, let's stream Wunderground weather data to an Initial State dashboard.
 
 [<< Part 3: Wunderground](Part-3.-Wunderground) - [Part 3: A Wunderground Dashboard >>](Part-3.-A-Wunderground-Dashboard)
