@@ -1,4 +1,56 @@
 ![Grove Pi With DHT22 Sensor](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22.jpg)
 
+The DHT22 is a high-precision digital humidity and temperature sensor. If you are going to capture temperature and humidity with a Grove sensor, this is the one to get because it is accurate to a few decimal places unlike its wimpy cousin, the DHT11, which has rather pathetic precision (+/- 1 degree Celsius).  The DHT22 is the white sensor and the DHT11 is the blue one. 
+
+1) Plug your DHT22 into D4 on the GrovePi+ (you can plug it into any of the 'D' ports, but you have to match the script settings with where you plugged it into). 
+
+2) Power on your Pi and navigate to the directory of choice. When I created this tutorial, I created a grovepi directory
+```
+$ cd ~/
+$ mkdir grovepi
+```
+
+3) Copy the GrovePi DHT Python script at https://github.com/InitialState/grovepi/blob/master/grovepi-dht.py to a new file.
+```
+$ nano dht.py
+copy/paste the contents of https://github.com/InitialState/grovepi/blob/master/grovepi-dht.py into nano
+```
+
+4) Modify the user settings at the top of this file accordingly
+```
+# --------- User Settings ---------
+# The DHT_SENSOR_TYPE below may need to be changed depending on which DHT sensor you have:
+#  0 - DHT11 - blue one - comes with the GrovePi+ Starter Kit
+#  1 - DHT22 - white one, aka DHT Pro or AM2302
+#  2 - DHT21 - black one, aka AM2301
+DHT_SENSOR_TYPE = 1
+# Connect the DHT sensor to one of the digital pins (i.e. 2, 3, 4, 7, or 8)
+DHT_SENSOR_PIN = 4
+# Initial State settings
+BUCKET_NAME = ":partly_sunny: Indoor Weather"
+BUCKET_KEY = "dht012715"
+ACCESS_KEY = "PLACE YOUR INITIAL STATE ACCESS KEY HERE"
+# Set the time between sensor reads
+MINUTES_BETWEEN_READS = 1
+CONVERT_TO_FAHRENHEIT = True
+# ---------------------------------
+```
+
+Specifically, you will need to place your Initial State access key (found in your Initial State account settings) in the ACCESS_KEY variable assignment. If you do not do this, your data will not be streamed into your Initial State account, making you very sad and frustrated. 
+
+There is a MINUTES_BETWEEN_READS variable that you can modify if you want to take data more frequently (e.g. set this to .1 to take data every 6 seconds).
+
+5) Save and exit
+``` 
+CTRL+X
+Y
+```
+
+6) Run this script
+```
+$ sudo python dht.py
+```
+
+7) Go to your Initial State account and look for a new bucket called "⛅️ Indoor Weather" (you may have to refresh the browser page to see the new bucket).
 
 [<< Part 2: GrovePi Setup](Part-2.-GrovePi-Setup) - [Part 2: DHT11 Temperature and Humidity Sensor >>](Part-2.-DHT11-Temperature-and-Humidity-Sensor)
