@@ -55,11 +55,12 @@ $ sudo python dht.py
 
 ![DHT22 Sensor in Tiles](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22Tiles.png)
 
-As you can see in the screenshot above, I ran my DHT22 for almost 5 hours. At 4:09 PM, the DHT22 decided to give me a bogus reading of 30.2 degrees F and -1% humidity. 
+As you can see in the screenshot above, I ran my DHT22 for almost 5 hours. At 4:09 PM, the DHT22 decided to give me a bogus reading of 30.2 degrees F and -1% humidity. To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
 
 Luckily, I can filter out this value in Waves (you can't filter this out in Tiles ... yet). Click on the Waves icon at the top to go into the Waves view. Here, you can manipulate the data a bit more. To get rid of the bogus temperature value, I first highlighted the Temperature(F) stream and applied an [expression](http://support.initialstate.com/knowledgebase/articles/505172-expressions-an-introduction): =filterout(<50) and hit enter.  For the humidity stream, I used the expression: =filterout(<0). This is the end result (much better):
 
 ![DHT22 Sensor in Tiles](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22Waves.png)
 
+To learn more about the different things you can do with Waves, check out http://support.initialstate.com/knowledgebase/topics/74567-waves.
 
 [<< Part 2: GrovePi Setup](Part-2.-GrovePi-Setup) - [Part 2: DHT11 Temperature and Humidity Sensor >>](Part-2.-DHT11-Temperature-and-Humidity-Sensor)
