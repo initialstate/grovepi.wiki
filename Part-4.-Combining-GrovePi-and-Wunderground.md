@@ -40,6 +40,10 @@ If you are ssh'ing into your Pi and want this script to run uninterrupted for a 
 $ nohup sudo python wunderground-grovepi-dht22.py &
 ```
 
-After a couple of days, it is interesting to compare the temperature changes in your room versus the temperature changes outside. Same with humidity. If you want to add more sensors to the same dashboard, simply send the data to the same BUCKET_KEY specified in the User Settings (along with the same ACCESS_KEY). These additional sensors can be on any device and located anywhere and still send data to the same bucket. For example, you could have 10 different temperature sensors connected to 10 different types of single-board computers (Pi, Arduino, BeagleBone, Edison) and have them all streaming data into your one super dashboard.  
+After a couple of days, it is interesting to compare the temperature changes in your room versus the temperature changes outside. Same with humidity. You can compare data from different time periods using the Tiles timeline at the top and the compare function:
+
+![Tiles Dashboard](https://initialstate.uservoice.com/assets/92932152/TilesTimespanCompare.gif)
+
+If you want to add more sensors to the same dashboard, simply send the data to the same BUCKET_KEY specified in the User Settings (along with the same ACCESS_KEY). These additional sensors can be on any device and located anywhere and still send data to the same bucket. For example, you could have 10 different temperature sensors connected to 10 different types of single-board computers (Pi, Arduino, BeagleBone, Edison) and have them all streaming data into your one super dashboard.  
 
 [<< Part 3: A Wunderground Dashboard](Part-3.-A-Wunderground-Dashboard)
