@@ -51,6 +51,11 @@ Y
 $ sudo python dht.py
 ```
 
-7) Go to your Initial State account and look for a new bucket called "⛅️ Indoor Weather" (you may have to refresh the browser page to see the new bucket).
+7) Go to your Initial State account and look for a new bucket called "⛅️ Indoor Weather" (you may have to refresh the browser page to see the new bucket). Click on this bucket then click on the Tiles icon.
+
+![DHT22 Sensor in Tiles](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22Tiles.png)
+
+As you can see in the screenshot above, I ran my DHT22 for almost 5 hours. At 4:09 PM, the DHT22 decided to give me a bogus reading of 30.2 degrees F and -1% humidity. 
+
 
 [<< Part 2: GrovePi Setup](Part-2.-GrovePi-Setup) - [Part 2: DHT11 Temperature and Humidity Sensor >>](Part-2.-DHT11-Temperature-and-Humidity-Sensor)
