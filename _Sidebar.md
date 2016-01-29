@@ -3,6 +3,7 @@
 - [Introduction](Home)
 - [**Part 1**: Initial State](Part-1.-Initial-State)
 - [**Part 2**: GrovePi](Part-2.-GrovePi)
+    - [GrovePi Setup](Part-2.-GrovePi-Setup)
     - [DHT22 Temperature and Humidity Sensor](Part-2.-DHT22-Temperature-and-Humidity-Sensor)
     - [DHT11 Temperature and Humidity Sensor](Part-2.-DHT11-Temperature-and-Humidity-Sensor)
 - [**Part 3**: Wunderground](Part-3.-Wunderground)
