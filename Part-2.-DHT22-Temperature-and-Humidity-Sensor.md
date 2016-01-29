@@ -1,6 +1,6 @@
 ![Grove Pi With DHT22 Sensor](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22.jpg)
 
-The DHT22 is a high-precision digital humidity and temperature sensor. If you are going to capture temperature and humidity with a Grove sensor, this is the one to get because it is accurate to a few decimal places unlike its wimpy cousin, the DHT11, which has rather pathetic precision (+/- 1 degree Celsius).  The DHT22 is the white sensor and the DHT11 is the blue one. 
+The DHT22 is a high-precision digital humidity and temperature sensor. If you are going to capture temperature and humidity with a Grove sensor, this is the one to get because it is accurate to a few decimal places unlike its wimpy cousin, the DHT11, which has rather pathetic precision (+/- 1° Celsius).  The DHT22 is the white sensor and the DHT11 is the blue one. 
 
 1) Plug your DHT22 into D4 on the GrovePi+ (you can plug it into any of the 'D' ports, but you have to match the script settings with where you plugged it into). 
 
@@ -55,7 +55,7 @@ $ sudo python dht.py
 
 ![DHT22 Sensor in Tiles](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22Tiles.png)
 
-As you can see in the screenshot above, I ran my DHT22 for almost 5 hours. At 4:09 PM, the DHT22 decided to give me a bogus reading of 30.2 degrees F and -1% humidity. To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
+As you can see in the screenshot above, I ran my DHT22 for almost 5 hours. At 4:09 PM, the DHT22 decided to give me a bogus reading of 30.2° F and -1% humidity. To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
 
 Luckily, I can filter out this value in Waves (you can't filter this out in Tiles ... yet). Click on the Waves icon at the top to go into the Waves view. Here, you can manipulate the data a bit more. To get rid of the bogus temperature value, I first highlighted the Temperature(F) stream and applied an [expression](http://support.initialstate.com/knowledgebase/articles/505172-expressions-an-introduction): =filterout(<50) and hit enter.  For the humidity stream, I used the expression: =filterout(<0). This is the end result (much better):
 
