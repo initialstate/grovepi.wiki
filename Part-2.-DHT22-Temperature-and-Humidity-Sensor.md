@@ -39,6 +39,8 @@ CONVERT_TO_FAHRENHEIT = True
 
 Specifically, you will need to place your Initial State access key (found in your Initial State account settings) in the ACCESS_KEY variable assignment. If you do not do this, your data will not be streamed into your Initial State account, making you very sad and frustrated. 
 
+> Note: You should copy/paste your Initial State ACCESS_KEY if at all possible to avoid any mistakes. Your ACCESS_KEY is case sensitive. 
+
 There is a MINUTES_BETWEEN_READS variable that you can modify if you want to take data more frequently (e.g. set this to .1 to take data every 6 seconds).
 
 5) Save and exit
@@ -51,6 +53,22 @@ Y
 ```
 $ sudo python dht.py
 ```
+
+> Note: If you get an error such as "ImportError:cannot import name grovepi", you may need to run your GrovePi scripts from within the GrovePi python directory. Try the following: 
+
+> $ cd /home/pi/Desktop/GrovePi/Software/Python
+
+> $ cp ~/grovepi/dht.py .
+
+> $ nano dht.py
+
+Modify line 1 from "from grovepi import grovepi" to "import grovepi" 
+
+CTRL+x
+
+y
+
+$ sudo python dht.py
 
 7) Go to your Initial State account and look for a new bucket called "⛅️ Indoor Weather" (you may have to refresh the browser page to see the new bucket). Click on this bucket then click on the Tiles icon.
 
