@@ -62,13 +62,13 @@ $ sudo python dht.py
 
 > $ nano dht.py
 
-Modify line 1 from "from grovepi import grovepi" to "import grovepi" 
+> Modify line 1 from "from grovepi import grovepi" to "import grovepi" 
 
-CTRL+x
+> CTRL+x
 
-y
+> y
 
-$ sudo python dht.py
+> $ sudo python dht.py
 
 7) Go to your Initial State account and look for a new bucket called "⛅️ Indoor Weather" (you may have to refresh the browser page to see the new bucket). Click on this bucket then click on the Tiles icon.
 
