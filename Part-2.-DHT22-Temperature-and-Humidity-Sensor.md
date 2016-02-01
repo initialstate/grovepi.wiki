@@ -8,6 +8,7 @@ The DHT22 is a high-precision digital humidity and temperature sensor. If you ar
 ```
 $ cd ~/
 $ mkdir grovepi
+$ cd grovepi
 ```
 
 3) Copy the GrovePi DHT Python script at https://github.com/InitialState/grovepi/blob/master/grovepi-dht.py to a new file.
