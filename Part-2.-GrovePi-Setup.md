@@ -16,6 +16,6 @@ $ sudo pip install grovepi
 
 The step, "$ sudo ./install.sh", will take several minutes. Be patient. 
 
-The last step, "$ sudo pip install grovepi", allows us to import the grovepi Python library from any directory on our Pi. If you skip this step, you will have to create all of your GrovePi projects within the /home/pi/Desktop/GrovePi/Script directory (which is icky).  
+The last step, "$ sudo pip install grovepi", allows us to import the grovepi Python library from any directory on our Pi. If you skip this step, you will have to create all of your GrovePi projects within the /home/pi/Desktop/GrovePi/Software/Python directory (which is icky).  
 
 [<< Part 2: GrovePi](Part-2.-GrovePi) - [Part 2: DHT22 Temperature and Humidity Sensor >>](Part-2.-DHT22-Temperature-and-Humidity-Sensor)
