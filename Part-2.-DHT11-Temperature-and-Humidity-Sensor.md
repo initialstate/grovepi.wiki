@@ -38,6 +38,8 @@ CONVERT_TO_FAHRENHEIT = True
 
 You will need to change the DHT_SENSOR_TYPE variable to 0 to specify the DHT11. You will also need to place your Initial State access key (found in your Initial State account settings) in the ACCESS_KEY variable assignment. If you do not do this, your data will not be streamed into your Initial State account, making you very sad and frustrated. 
 
+> Note: You should copy/paste your Initial State ACCESS_KEY if at all possible to avoid any mistakes. Your ACCESS_KEY is case sensitive. 
+
 There is a MINUTES_BETWEEN_READS variable that you can modify if you want to take data more frequently (e.g. set this to .1 to take data every 6 seconds).
 
 5) Save and exit
