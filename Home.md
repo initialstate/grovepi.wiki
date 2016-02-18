@@ -13,6 +13,7 @@ If the Grove System makes wiring up complex electronic circuits easy, connecting
 Project level: Beginner
 Approximate time to complete: 30-60 minutes
 ```
+**You can purchase the GrovePi+ Internet of Things Initial State Kit at http://www.dexterindustries.com/shop/grovepi-internet-things-initial-state-kit/**
 
 In this step-by-step tutorial, you will:
 - learn how to use Initial State to build your own personal sensor dashboards that you can access from any web browser on your laptop or mobile device
