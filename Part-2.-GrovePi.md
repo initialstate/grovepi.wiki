@@ -7,4 +7,6 @@ The GrovePi+ gives you 15 4-pin Grove interfaces on a single board including thr
 
 Setup is easy. Connecting sensors to your GrovePi+ is even easier. Let's get started. 
 
+**You can purchase the GrovePi+ Internet of Things Initial State Kit at http://www.dexterindustries.com/shop/grovepi-internet-things-initial-state-kit/**
+
 [<< Part 1: Initial State](Part-1.-Initial-State) - [Part 2: GrovePi Setup >>](Part-2.-GrovePi-Setup)
