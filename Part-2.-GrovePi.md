@@ -6,6 +6,8 @@ The GrovePi+ gives you 15 4-pin Grove interfaces on a single board including thr
 
 * [DHT22 Digital Temperature and Humidity Pro](Part-2.-DHT22-Temperature-and-Humidity-Sensor)
 * [DHT11 Digital Temperature and Humidity Wimpy](Part-2.-DHT11-Temperature-and-Humidity-Sensor)
+* [PIR Motion - Part of the "Protect Your Girl Scout Cookies with a Raspberry Pi" tutorial](https://github.com/InitialState/precious-protector/wiki/Part-3.-Motion-Detection)
+* [Ultrasonic Range Finder - Part of the "Protect Your Girl Scout Cookies with a Raspberry Pi" tutorial](https://github.com/InitialState/precious-protector/wiki/Part-4.-Proximity-Detection)
 
 Setup is easy. Connecting sensors to your GrovePi+ is even easier. Let's get started. 
 
