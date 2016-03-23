@@ -23,7 +23,7 @@ BUCKET_KEY = "wu012715"
 ACCESS_KEY = "PLACE YOUR INITIAL STATE ACCESS KEY HERE"
 # Set the time between sensor reads
 MINUTES_BETWEEN_READS = 15
-CONVERT_TO_FAHRENHEIT = True
+METRIC_UNITS = False
 # ---------------------------------
 ```
 
