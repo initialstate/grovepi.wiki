@@ -1,7 +1,7 @@
-#The GrovePi Plug-N-Stream Data Playground
+# The GrovePi Plug-N-Stream Data Playground
 ---
 
-#Introduction
+# Introduction
 
 ![Grove Pi Playground](https://github.com/InitialState/grovepi/wiki/img/GrovePiPlayground.jpg)
 
