@@ -6,16 +6,13 @@ Next, we need to install the GrovePi software onto our Pi to make reading Grove 
 
 The TL;DR version is as follows:
 ```
-$ cd /home/pi/Desktop
-$ sudo git clone https://github.com/DexterInd/GrovePi
-$ cd /home/pi/Desktop/GrovePi/Script
-$ sudo chmod +x install.sh
-$ sudo ./install.sh
+$ sudo curl -kL dexterindustries.com/update_grovepi | bash
 $ sudo pip install grovepi
+$ sudo reboot
 ```
 
-The step, "$ sudo ./install.sh", will take several minutes. Be patient. 
+The installation will take several minutes. Be patient. 
 
-The last step, "$ sudo pip install grovepi", allows us to import the grovepi Python library from any directory on our Pi. If you skip this step, you will have to create all of your GrovePi projects within the /home/pi/Desktop/GrovePi/Software/Python directory (which is icky).  
+The step, "$ sudo pip install grovepi", allows us to import the grovepi Python library from any directory on our Pi. If you skip this step, you will have to create all of your GrovePi projects within the /home/pi/Desktop/GrovePi/Software/Python directory (which is icky).  
 
 [<< Part 2: GrovePi](Part-2.-GrovePi) - [Part 2: DHT22 Temperature and Humidity Sensor >>](Part-2.-DHT22-Temperature-and-Humidity-Sensor)
