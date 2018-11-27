@@ -76,6 +76,6 @@ Luckily, I can filter out this value in Waves (you can't filter this out in Tile
 
 ![DHT22 Sensor in Tiles](https://github.com/InitialState/grovepi/wiki/img/GrovePiDHT22Waves.png)
 
-To learn more about the different things you can do with Waves, check out http://support.initialstate.com/knowledgebase/topics/74567-waves.
+To learn more about the different things you can do with Waves, check out [the Waves support page](https://support.initialstate.com/hc/en-us/articles/360002856752-Introduction-to-Waves?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Grove%20Pi%20Playground%20-%20%5BFUS%5D%20-%20Wave%20Support).
 
 [<< Part 2: GrovePi Setup](Part-2.-GrovePi-Setup) - [Part 2: DHT11 Temperature and Humidity Sensor >>](Part-2.-DHT11-Temperature-and-Humidity-Sensor)
